@@ -2,7 +2,7 @@ defmodule El.REPL do
   import Application, only: [ensure_all_started: 1]
   import Elita, only: [spawn: 2]
   import El.Tunnel, only: [boot: 1, reach: 1]
-  import Agent.Harness, only: [dispatch: 3]
+  import Agent.Harness, only: [dispatch: 4]
   import El.Sessions, only: [log: 1]
   import El.Repl.Route, only: [route: 4]
   import IO, only: [read: 2, puts: 1, write: 1]
@@ -93,7 +93,7 @@ defmodule El.REPL do
   end
 
   defp handle(agent, nil, "log"), do: agent |> log() |> puts()
-  defp handle(agent, nil, input), do: dispatch(agent, input, :ask) |> puts()
+  defp handle(agent, nil, input), do: dispatch(agent, input, :ask, agent) |> puts()
   defp handle(agent, :undefined, "log"), do: handle(agent, nil, "log")
   defp handle(agent, :undefined, input), do: handle(agent, nil, input)
 end

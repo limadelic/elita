@@ -24,7 +24,7 @@ defmodule Tools.Sys.Ask.Schema do
 end
 
 defmodule Tools.Sys.Ask do
-  import Agent.Harness, only: [dispatch: 3]
+  import Agent.Harness, only: [dispatch: 4]
   import Log, only: [write: 1, agent: 5, trace: 1]
   import String, only: [trim: 1]
 
@@ -37,7 +37,7 @@ defmodule Tools.Sys.Ask do
 
   def exec(_, %{"recipient" => r, "question" => q}, %{name: s, skip_logs: l} = state) do
     query(s, r, q, l)
-    result = dispatch(r, q, :ask)
+    result = dispatch(r, q, :ask, s)
     reply(r, s, result, l)
     {result, state}
   end

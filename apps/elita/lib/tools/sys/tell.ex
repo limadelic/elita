@@ -24,7 +24,7 @@ defmodule Tools.Sys.Tell.Schema do
 end
 
 defmodule Tools.Sys.Tell do
-  import Agent.Harness, only: [dispatch: 3]
+  import Agent.Harness, only: [dispatch: 4]
   import Log, only: [log: 5, agent: 5]
 
   @icon "📢"
@@ -35,7 +35,7 @@ defmodule Tools.Sys.Tell do
 
   def exec(_, %{"recipient" => r, "message" => m}, %{name: s, skip_logs: l} = state) do
     note(@icon, s, r, m, l)
-    dispatch(r, "[from #{s}] #{m}", :tell)
+    dispatch(r, "[from #{s}] #{m}", :tell, s)
     {"sent", state}
   end
 

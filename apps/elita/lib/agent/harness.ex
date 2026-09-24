@@ -8,12 +8,12 @@ defmodule Agent.Harness do
   import Node, only: [list: 0]
   import Utils.Normalize, only: [name: 1]
 
-  def dispatch(recipient, message, :ask) do
-    recipient |> locate() |> ask!(recipient, message)
+  def dispatch(recipient, message, :ask, sender) do
+    recipient |> locate() |> ask!(recipient, message, sender)
   end
 
-  def dispatch(recipient, message, :tell) do
-    recipient |> locate() |> tell!(recipient, message)
+  def dispatch(recipient, message, :tell, sender) do
+    recipient |> locate() |> tell!(recipient, message, sender)
   end
 
   defp locate(recipient) do
@@ -62,15 +62,15 @@ defmodule Agent.Harness do
   defp impl(:headless), do: Agent.Kind.Puppet
   defp impl(:puppet), do: Agent.Kind.Puppet
 
-  defp ask!([{_pid, %{kind: kind}}] = entry, recipient, message) do
-    impl(kind).ask(entry, recipient, message)
+  defp ask!([{_pid, %{kind: kind}}] = entry, recipient, message, sender) do
+    impl(kind).ask(entry, recipient, message, sender)
   end
 
-  defp ask!([], recipient, _message), do: "unknown: #{recipient}"
+  defp ask!([], recipient, _message, _sender), do: "unknown: #{recipient}"
 
-  defp tell!([{_pid, %{kind: kind}}] = entry, recipient, message) do
-    impl(kind).forward(entry, recipient, message)
+  defp tell!([{_pid, %{kind: kind}}] = entry, recipient, message, sender) do
+    impl(kind).forward(entry, recipient, message, sender)
   end
 
-  defp tell!([], recipient, _message), do: "unknown: #{recipient}"
+  defp tell!([], recipient, _message, _sender), do: "unknown: #{recipient}"
 end
