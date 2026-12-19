@@ -1,5 +1,5 @@
 From c49b1096ed626841e90ed610818a87972040fd83 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 15:15:08 -0400
 Subject: [PATCH 01/12] bare mode: hide all 8 elements and features
 
@@ -1669,7 +1669,7 @@ index 0000000..b2c556c
 
 
 From b51bd1cc9b12fba1b18960f6ffc94f931e97fabc Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 15:25:59 -0400
 Subject: [PATCH 02/12] Lab bare view as Mike approved
 
@@ -1917,7 +1917,7 @@ index 0000000..16dce27
 
 
 From 4115575ef031fa2a2dfa992092b750bd16785790 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 15:29:51 -0400
 Subject: [PATCH 03/12] Sharp canvas backing 1920x1080
 
@@ -1954,7 +1954,7 @@ index cd71497..c1af06a 100644
 
 
 From 9f32128990355b08f5ae59c71b68b22c7e47e664 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 16:02:54 -0400
 Subject: [PATCH 04/12] Remove test and proof scripts
 
@@ -3454,7 +3454,7 @@ index b2c556c..0000000
 
 
 From 85c9277fcfe212c8f70dc763eb4fada5bf028675 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 16:02:58 -0400
 Subject: [PATCH 05/12] Remove added e2e tests
 
@@ -3624,7 +3624,7 @@ index 31ffbeb..0000000
 
 
 From 3e2c8bd1190a55cf3ecb83279f82f4f01c2a9069 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 16:03:23 -0400
 Subject: [PATCH 06/12] Remove added settings
 
@@ -3649,7 +3649,7 @@ index b92a720..0000000
 
 
 From fbcdeee57412919de116aa4f8e728b00f95b8a16 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 16:23:14 -0400
 Subject: [PATCH 07/12] Lab view without a mode flag
 
@@ -3823,7 +3823,7 @@ index c1af06a..c9ff219 100644
 
 
 From 6810cfc4507a18475f2ce245340184c89c8abc61 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Wed, 23 Sep 2026 16:35:02 -0400
 Subject: [PATCH 08/12] Keep only 1080p and fit changes
 
@@ -3947,7 +3947,7 @@ index c9ff219..12c8452 100644
 
 
 From 25d00a0ec88d99124b16e6878e41dd6be7457886 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Thu, 24 Sep 2026 00:04:42 -0400
 Subject: [PATCH 09/12] Read nick and room params, open in World
 
@@ -3989,7 +3989,7 @@ index 12c8452..5b59de5 100644
 
 
 From ec2eb4332736fa902991963f0ac2c02da6ef0c32 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Thu, 24 Sep 2026 01:27:56 -0400
 Subject: [PATCH 10/12] Scale and center room to fill canvas
 
@@ -4145,7 +4145,7 @@ index 0000000..f0c1fc5
 
 
 From ad7019b48d9bdfc1efc083aaa5fa2e414f937a23 Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Thu, 24 Sep 2026 01:32:03 -0400
 Subject: [PATCH 11/12] Extract scale/offset calculation, fix overlay canvas
  positioning
@@ -4276,7 +4276,7 @@ index 0000000..c4fb229
 
 
 From ed3834eb45c798eac342e2bfc86e963075a701fa Mon Sep 17 00:00:00 2001
-From: msuarz <mikemps@gmail.com>
+From: msuarz <lab@example.com>
 Date: Thu, 24 Sep 2026 01:33:44 -0400
 Subject: [PATCH 12/12] Fix overlay scale: draw vignette, scanlines at 6x
 
